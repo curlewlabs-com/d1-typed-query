@@ -51,8 +51,11 @@ semantics as D1 runs them, and no dialect switch.
 Install the release tarball (the package is not on npm):
 
 ```sh
-bun add https://github.com/curlewlabs-com/d1-typed-query/releases/download/v0.5.0/curlewlabs-com-d1-typed-query-0.5.0.tgz
+bun add 'https://github.com/curlewlabs-com/d1-typed-query/releases/download/<tag>/curlewlabs-com-d1-typed-query-<version>.tgz'
 ```
+
+Copy the exact install command from the
+[latest release notes](https://github.com/curlewlabs-com/d1-typed-query/releases/latest).
 
 The package ships TypeScript source, so the builder and the freezer run under a
 runtime that loads TypeScript, such as Bun. The runtime entry is bundled into
