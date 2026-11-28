@@ -12,6 +12,7 @@ request that says what behavior changes and how you verified it.
 ```sh
 bun install --frozen-lockfile
 bun run typecheck
+bun x --no-install tsc -p tsconfig.contract.json
 bun run test
 ```
 

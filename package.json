@@ -26,7 +26,7 @@
     "LICENSE-APACHE"
   ],
   "scripts": {
-    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.contract.json && tsc -p test/tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json && tsc -p test/tsconfig.json",
     "test": "bun test --no-install --timeout 60000 test"
   },
   "devDependencies": {
